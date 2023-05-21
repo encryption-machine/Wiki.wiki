@@ -1,0 +1,25 @@
+ # Wiki проекта "Шлифовальная машина" 
+Здесь собраны все артефакты проекта и файлы команды
+
+## Файлы команды
+
+[Состав команды, контакты и доступность](https://docs.google.com/spreadsheets/d/1DL-o5onEtQnMpgZ5yYd5hH8aRIZlj2-lfBQCkElQTqE/edit#gid=716200309)
+
+[Фич лист проекта](https://docs.google.com/spreadsheets/d/1inTEE-QIW51OTvwjCGDhTSAtl-GvzFiGJ2iD-2onfwY/edit?usp=sharing)
+
+### Рабочие пространства
+
+[Доска Miro](https://miro.com/app/board/uXjVMHpRrdE=/) - здесь звонки, ретро, MindMap от QA и что-то ещё)
+
+[Доска Figma ](https://www.figma.com/file/GeQNLpMLM84mA37u3fbfKs/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82-%22%D0%A8%D0%B8%D1%84%D1%80%D0%BE%D0%B2%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F-%D0%BC%D0%B0%D1%88%D0%B8%D0%BD%D0%B0%22?type=design&node-id=0%3A1&t=R9rnztLn4Jv6JBCY-1) - здесь прототип, референсы, макеты, дизайн 
+
+Канбан в Github
+
+### Вебинары и сессии
+
+[KickOff встреча 18.05](https://disk.yandex.ru/i/ysYjxieJrkqoiw  )
+
+[Вебинар по плану тестирования 19.05]( https://disk.yandex.ru/i/scD8QPf2np6N-Q )
+
+[Вебинар по работе с GitHub](https://disk.yandex.ru/d/oE2q4dWzfOY87A        )
+
