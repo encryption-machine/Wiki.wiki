@@ -25,6 +25,8 @@
 
 [Вебинар по работе с GitHub](https://disk.yandex.ru/d/oE2q4dWzfOY87A        )
 
+[Вебинар по qase.io](https://drive.google.com/file/d/1EYB9-_GSSozO-WzYgsativ7mKA5fBUlq/view?usp=sharing)
+
 
 ### Звонки с командами
 
