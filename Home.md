@@ -7,6 +7,8 @@
 
 [Фич лист проекта](https://docs.google.com/spreadsheets/d/1inTEE-QIW51OTvwjCGDhTSAtl-GvzFiGJ2iD-2onfwY/edit?usp=sharing)
 
+[Пример плана тестирования](https://drive.google.com/file/d/1E87tWZGmXeb6lXv5UaFbgfShZ5TkwzBJ/view?usp=sharing)
+
 ### Рабочие пространства
 
 [Доска Miro](https://miro.com/app/board/uXjVMHpRrdE=/) - здесь звонки, ретро, MindMap от QA и что-то ещё)
@@ -23,3 +25,7 @@
 
 [Вебинар по работе с GitHub](https://disk.yandex.ru/d/oE2q4dWzfOY87A        )
 
+
+### Звонки с командами
+
+[Встречи со всеми командами 22.05](https://drive.google.com/drive/folders/1hB7580pl_3KLJ2FZfsmXY8VDjBXkNOXo?usp=sharing)
