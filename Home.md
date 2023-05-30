@@ -27,6 +27,7 @@
 
 [Вебинар по qase.io](https://drive.google.com/file/d/1EYB9-_GSSozO-WzYgsativ7mKA5fBUlq/view?usp=sharing)
 
+[Вебинар по настройке CI/CD 29.05](https://disk.yandex.ru/i/GlMp_f0AmLvAfw  )
 
 ### Звонки с командами
 
