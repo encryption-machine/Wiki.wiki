@@ -29,6 +29,8 @@
 
 [Вебинар по настройке CI/CD 29.05](https://disk.yandex.ru/i/GlMp_f0AmLvAfw  )
 
+[АМА-сессия по теме "Как совместно и эффективно работать разработчикам из направлений front и back"](https://disk.yandex.ru/d/dcKmsjZ9kapfIA)
+
 ### Звонки с командами
 
 [Встречи со всеми командами 22.05](https://drive.google.com/drive/folders/1hB7580pl_3KLJ2FZfsmXY8VDjBXkNOXo?usp=sharing)
