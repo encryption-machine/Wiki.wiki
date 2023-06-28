@@ -13,9 +13,7 @@
 
 [Доска Miro](https://miro.com/app/board/uXjVMHpRrdE=/) - здесь звонки, ретро, MindMap от QA и что-то ещё)
 
-[Доска Figma ](https://www.figma.com/file/GeQNLpMLM84mA37u3fbfKs/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82-%22%D0%A8%D0%B8%D1%84%D1%80%D0%BE%D0%B2%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F-%D0%BC%D0%B0%D1%88%D0%B8%D0%BD%D0%B0%22?type=design&node-id=0%3A1&t=R9rnztLn4Jv6JBCY-1) - здесь прототип, референсы, макеты, дизайн 
-
-Канбан в Github
+[Доска Figma ](https://www.figma.com/file/sXoX6dcw6Z1RoAZCmAe6BA/%D0%A8%D0%B8%D1%84%D1%80%D0%BE%D0%B2%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F-%D0%BC%D0%B0%D1%88%D0%B8%D0%BD%D0%B0-(%D0%95%D0%BA%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%BD%D0%B0)?type=design&node-id=7%3A5365&t=l6zi4cMymBLzPdmW-1) - здесь прототип, референсы, макеты, дизайн 
 
 ### Вебинары и сессии
 
@@ -37,4 +35,4 @@
 
 ### История проекта
 
-[Гугл док с историей](https://docs.google.com/document/d/15sbyK0brwoZybwo8LupHLEn2NOcFY3Wak2q6bwS0o28/edit)
+[Гугл док с историей](https://docs.google.com/document/d/15sbyK0brwoZybwo8LupHLEn2NOcFY3Wak2q6bwS0o28/edit)-здесь инфа о нашем прогрессе и последовательности действий
