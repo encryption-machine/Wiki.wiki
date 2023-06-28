@@ -34,3 +34,7 @@
 ### Звонки с командами
 
 [Встречи со всеми командами 22.05](https://drive.google.com/drive/folders/1hB7580pl_3KLJ2FZfsmXY8VDjBXkNOXo?usp=sharing)
+
+### История проекта
+
+[Гугл док с историей](https://docs.google.com/document/d/15sbyK0brwoZybwo8LupHLEn2NOcFY3Wak2q6bwS0o28/edit)
