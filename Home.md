@@ -35,4 +35,4 @@
 
 ### История проекта
 
-[Гугл док с историей](https://docs.google.com/document/d/15sbyK0brwoZybwo8LupHLEn2NOcFY3Wak2q6bwS0o28/edit)-здесь инфа о нашем прогрессе и последовательности действий
+[Гугл док с историей](https://docs.google.com/document/d/15sbyK0brwoZybwo8LupHLEn2NOcFY3Wak2q6bwS0o28/edit) - здесь инфа о нашем прогрессе и последовательности действий
