@@ -33,6 +33,8 @@
 
 [Встречи со всеми командами 22.05](https://drive.google.com/drive/folders/1hB7580pl_3KLJ2FZfsmXY8VDjBXkNOXo?usp=sharing)
 
+[Созвон 29.06 по настройке CI/CD, тестированию и другим вопросам](https://drive.google.com/file/d/1_eLYVqxQSAc_X2YkV-_ZcLDJYve2O4jP/view?usp=drive_link)
+
 ### История проекта
 
 [Гугл док с историей](https://docs.google.com/document/d/15sbyK0brwoZybwo8LupHLEn2NOcFY3Wak2q6bwS0o28/edit) - здесь инфа о нашем прогрессе и последовательности действий
